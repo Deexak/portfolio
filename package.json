@@ -1,0 +1,22 @@
+{
+  "name": "editorial-photography-portfolio",
+  "version": "1.0.0",
+  "description": "Editorial photography & videography portfolio for Himanshu Kasliwal",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "photography",
+    "videography",
+    "static-site"
+  ],
+  "author": "Himanshu Kasliwal",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
